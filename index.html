@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <h1 class="logo">MyPortfolio</h1>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="theme-toggle">🌙</button>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section home">
+  <div class="home-content">
+    <h2>Hello, I’m <span>Jonathan</span></h2>
+    <h3>Aspiring Web Developer | IT Student</h3>
+    <p>
+      Building modern, responsive, and user-friendly web applications.
+    </p>
+    <blockquote>
+      “Code is like humor. When you have to explain it, it’s bad.”
+    </blockquote>
+    <a href="#projects" class="btn">View My Projects</a>
+  </div>
+  <div class="home-image">
+    <img src="images/profile.jpg" alt="Profile Photo">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <h2>About Me</h2>
+  <p>
+    I am a first-year IT student with a strong interest in web development and
+    programming. I enjoy learning how websites work from front-end to back-end.
+  </p>
+
+  <ul class="about-list">
+    <li><strong>Education:</strong> BS Information Technology (1st Year)</li>
+    <li><strong>Interests:</strong> Web Development, UI/UX, Programming</li>
+    <li><strong>Hobbies:</strong> Coding, gaming, exploring new tech</li>
+  </ul>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+    <div>
+      <h3>Programming</h3>
+      <p>HTML, CSS, JavaScript, C, Python</p>
+    </div>
+
+    <div>
+      <h3>Tools</h3>
+      <p>Git, GitHub, VS Code, Linux</p>
+    </div>
+
+    <div>
+      <h3>Technical Areas</h3>
+      <p>Web Development, Database Basics, Networking</p>
+    </div>
+
+    <div>
+      <h3>Soft Skills</h3>
+      <p>Teamwork, Communication, Problem Solving</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>Student Management System</h3>
+      <p>
+        A simple console-based system for managing student records.
+      </p>
+      <p><strong>Role:</strong> Programmer</p>
+      <p><strong>Tools:</strong> C Language</p>
+    </div>
+
+    <div class="project-card">
+      <h3>Personal Portfolio Website</h3>
+      <p>
+        A responsive single-page portfolio showcasing my skills and projects.
+      </p>
+      <p><strong>Role:</strong> Designer & Developer</p>
+      <p><strong>Tools:</strong> HTML, CSS, JavaScript</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <h2>Contact Me</h2>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <div class="contact-info">
+    <p>Email: yourname@email.com</p>
+    <p>
+      GitHub: <a href="#">github.com/yourname</a><br>
+      Facebook: <a href="#">fb.com/yourpage</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Jonathan | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
